@@ -18,7 +18,7 @@ The production web build installs an offline service worker on HTTPS or localhos
 
 ## Android
 
-Install JDK 21 and the Android SDK with platform 37 and build tools 37.0.0. Set the Android SDK location in Android Studio or through `ANDROID_HOME`.
+Install JDK 21 and the Android SDK with platform 36 and build tools 36.0.0. Set the Android SDK location in Android Studio or through `ANDROID_HOME`.
 
 ```sh
 npm run android
