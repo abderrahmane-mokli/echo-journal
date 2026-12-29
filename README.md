@@ -1,5 +1,11 @@
 # Echo
 
+## Install on Android
+
+[Download echo-journal.apk](https://github.com/abderrahmane-mokli/echo-journal/raw/main/echo-journal.apk)
+
+Open the link on your Android phone, download the APK, then tap it to install.
+
 An offline-first, deterministic Socratic journal for web and Android. Echo uses local keyword, length and phrase rules to choose follow-up questions. It makes no AI or backend calls.
 
 ## Run locally
