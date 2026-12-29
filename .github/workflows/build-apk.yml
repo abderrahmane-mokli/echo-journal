@@ -18,9 +18,11 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: android-actions/setup-android@v3
       - name: Install Android SDK
-        run: sdkmanager "platforms;android-37" "build-tools;37.0.0"
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          "$SDKMANAGER" --licenses < <(yes) > /dev/null
+          "$SDKMANAGER" "platforms;android-37" "build-tools;37.0.0"
       - run: npm ci
       - run: npm test
       - run: npm run android
@@ -40,3 +42,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "build-${GITHUB_RUN_NUMBER}" echo-journal.apk --target "$GITHUB_SHA" --title "Echo build ${GITHUB_RUN_NUMBER}" --notes "Debug-signed Android build from ${GITHUB_SHA}."
+
